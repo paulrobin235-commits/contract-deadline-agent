@@ -1,0 +1,8 @@
+# Level 1 (notebook exploration) dependencies
+anthropic       # official Claude API client
+pypdf           # extract text from PDF files
+pydantic        # typed schemas and validation of model output
+pandas          # load annotations.csv and compare results
+python-dotenv   # load API keys from .env into environment variables
+ipykernel       # lets the notebook editor run code inside .venv
+nbstripout      # strips notebook outputs before they reach git

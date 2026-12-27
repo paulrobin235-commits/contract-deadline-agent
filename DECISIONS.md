@@ -35,3 +35,8 @@ One entry per structural choice. Newest at the bottom.
 **Why:** common practitioner reading for contract durations; the start day is the first day of performance.
 **Rejected:** D + N months (2028-01-15), by analogy with the "quantième à quantième" rule of the French Code of Civil Procedure (art. 640–642), which governs procedural deadlines, not contract terms. Defensible, so not wrong.
 **Consequence:** such fields are flagged in `annotations.csv` (`ambiguous_fields`), and so are the dates derived from them (`non_renewal_deadline`). The system must surface the ambiguity and ask the user to confirm, never pick silently. In evaluation, a flagged field counts as correct only if the model flags the doubt.
+
+## 2026-12-19 · What I write by hand
+**Decision:** I write the schema, prompts and evaluation myself. Plumbing can be written by Claude Code, on condition that I can predict, explain and modify it without the agent.
+**Why:** judging agent-written code matters more than typing it; schema, prompt and evaluation are where an AI engineer adds value.
+**Rejected:** writing everything by hand (slow, low value on plumbing); delegating everything (cannot defend or debug the code).

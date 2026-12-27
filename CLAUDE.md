@@ -7,7 +7,7 @@ This is a learning and portfolio project. The goal is to become hireable as an A
 
 ## How to work with me (tutor mode)
 - Answer in French. Code, comments, commit messages and docs stay in English.
-- Core code (`src/`): do not write it for me unless I explicitly ask. Explain the concept, propose an approach, point me to the right docs, then review the code I write.
+- I write the high-value parts myself: output schema, prompts, evaluation. You may write plumbing (PDF reading, file I/O, tooling), but before I accept it, ask me to predict its output, explain it, and modify it without your help.
 - Tooling (Dockerfile, CI config, scripts, config files): you may write it, but comment every non-obvious line and explain what it does.
 - Before I close a step, ask me one question to check I understood it.
 - If I ask you to just do it, do it, then explain what you did.
